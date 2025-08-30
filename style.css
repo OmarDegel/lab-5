@@ -1,0 +1,174 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  max-width: 1200px; 
+  margin: 0 auto; 
+}
+
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #bbbbbb;
+}
+body {
+  font-family: "Montserrat", sans-serif;
+}
+/* hrader  */
+nav {
+  background-color: rgb(13, 16, 22);
+  padding: 20px 0;
+}
+nav.dark {
+  background-color: #abbb64;
+}
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav .container img {
+  width: 50px;
+  border-radius: 100%;
+}
+nav .container ul {
+  display: flex;
+  gap: 30px;
+}
+
+nav .container ul li a {
+  color: white;
+  padding: 7px 10px;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+nav .container ul li a:hover {
+  border-bottom: 2px solid #fff;
+}
+nav .container button {
+  padding: 10px 20px;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+nav .container button:hover {
+  background-color: #fff;
+  color: rgb(13, 16, 22);
+  cursor: pointer;
+}
+/* header  */
+/* video   */
+.video {
+  background-color: #202441;
+}
+.video.dark{
+    background-color: #5e6a2b;
+}
+.video video {
+  height: 100vh;
+  padding: 20px 0;
+}
+/* video   */
+
+/* content */
+.content {
+  padding: 50px 0;
+  background-color: #333c7e;
+}
+.content.dark{
+    background-color: #646d3a;
+}
+.content .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.content .content-text {
+  width: 50%;
+}
+.content .content-text h2 {
+  font-size: 50px;
+}
+.content .content-text p {
+  margin-top: 10px;
+  line-height: 1.6;
+}
+.content .content-img {
+  width: 50%;
+}
+.content .content-img img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* content */
+/* footer */
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer {
+  background-color: #24262b;
+  padding: 70px 0;
+}
+
+footer .info{
+    width :30%
+}
+.col h2 {
+  font-size: 18px;
+  color: #ffffff;
+  text-transform: capitalize;
+  margin-bottom: 35px;
+  font-weight: 500;
+}
+.col p {
+  font-size: 16px;
+  color: #bbbbbb;
+  text-transform: capitalize;
+  font-weight: 300;
+  line-height: 1.6;
+}
+.col ul li{
+    margin-bottom: 15px;
+}
+.col ul li a {
+  font-size: 16px;
+  text-transform: capitalize;
+  font-weight: 300;
+  transition: all 0.3s ease;
+}
+.col ul li a:hover {
+  color: #ffffff;
+  padding-left: 8px;
+}
+.col .social-links a {
+  display: inline-block;
+  height: 40px;
+  width: 40px;
+  background-color: rgba(255, 255, 255, 0.2);
+  margin : 0 5px;
+  text-align: center;
+  line-height: 40px;
+  border-radius: 50%;
+  color: #ffffff;
+  transition: all 0.5s ease;
+}
+.col .social-links a:hover {
+  color: #24262b;
+  background-color: #ffffff;
+}
+
+/* footer */
